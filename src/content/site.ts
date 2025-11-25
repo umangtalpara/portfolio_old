@@ -101,7 +101,7 @@ export const siteContent: SiteContent = {
         'Implemented email automation features that enabled personalized candidate outreach, nurturing, and engagement campaigns',
         'Collaborated with cross-functional teams using tools like Jira to manage project delivery, track workflows, and ensure alignment with business goals',
       ],
-      tech: ['Node.js', 'Express', 'Nest.js', 'MongoDB', 'Elasticsearch', 'RabbitMQ', 'Jira'],
+      tech: [ "JavaScript", "TypeScript", "Node.js", "Exprees.js", "Nest.js", "AWS", "Jest", "MongoDB", "Elasticsearch", "RabbitMQ", "Jenkins", "Jira"],
     },
     {
       id: 'frendy',
@@ -118,7 +118,7 @@ export const siteContent: SiteContent = {
         'Led development and implementation of operational modules, including ticketing systems, combo management, multilevel stock management, and promotional offers',
         'Applied Redis for caching, Sentry, and microservice orchestration',
       ],
-      tech: ['Node.js', 'Express', 'Nest.js', 'Vue.js', 'Vuetify', 'MySQL', 'Redis'],
+      tech: [ "JavaScript", "TypeScript", "Node.js", "Exprees.js", "Nest.js", "Vue.js", "Vuetify", "MySQL", "Redis", "Sentry", "Vercel", "Kafka", "Slack", "DBeaver"],
       metrics: [
         { label: 'Users', value: '95,000+' },
         { label: 'Orders', value: '700,000+' },
@@ -135,7 +135,7 @@ export const siteContent: SiteContent = {
         'Designed and implemented APIs and RESTful web services using Node.js',
         'Strong analytical, debugging, and problem-solving abilities in delivering quality',
       ],
-      tech: ['Node.js', 'Express', 'MongoDB'],
+      tech: ["HTML", "CSS", "JavaScript", "Node.js", 'Express', 'MongoDB'],
     },
   ],
   projects: [
@@ -192,7 +192,7 @@ export const siteContent: SiteContent = {
     {
       id: 'backend',
       name: 'Backend',
-      skills: ['Node.js', 'Express.js', 'Nest.js', 'REST APIs', 'Jest'],
+      skills: [ "JavaScript", "TypeScript", "Node.js", "Exprees.js", "Nest.js", "AWS", "Jest"],
     },
     {
       id: 'data-infra',
@@ -202,7 +202,7 @@ export const siteContent: SiteContent = {
     {
       id: 'frontend',
       name: 'Frontend',
-      skills: ['Vue.js', 'Vuetify'],
+      skills: ['Vue.js', 'Vuetify', 'HTML', 'CSS', 'React'],
     },
     {
       id: 'devops-collab',
