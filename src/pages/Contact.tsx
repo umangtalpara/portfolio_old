@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { motion } from 'framer-motion'
-import { Mail, Linkedin, Phone, Copy, Check } from 'lucide-react'
+import { Mail, Linkedin, Phone, Copy, Check, Clock, MessageSquare } from 'lucide-react'
 import { Section } from '@/components/Section'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
@@ -97,10 +97,41 @@ export function Contact() {
           transition={{ duration: 0.5 }}
           className="max-w-4xl mx-auto"
         >
-          <h1 className="text-4xl font-bold font-heading mb-4 gradient-text">Get in Touch</h1>
-          <p className="text-lg text-slate-600 dark:text-slate-300 mb-12">
-            Have a project in mind or want to collaborate? Let's connect!
+          <h1 className="text-4xl font-bold font-heading mb-4 gradient-text">Let's Talk!</h1>
+          <p className="text-lg text-slate-600 dark:text-slate-300 mb-8">
+            Have a project in mind? I'd love to hear about it.
           </p>
+
+          {/* Feature Highlights */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+            <Card className="border-2 border-emerald-100 dark:border-emerald-900/30">
+              <CardContent className="pt-6">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="p-2 rounded-lg bg-emerald-100 dark:bg-emerald-900/30">
+                    <Clock className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
+                  </div>
+                  <h3 className="font-semibold text-lg">Quick Response</h3>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  I aim to respond within 24 hours
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 border-emerald-100 dark:border-emerald-900/30">
+              <CardContent className="pt-6">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="p-2 rounded-lg bg-emerald-100 dark:bg-emerald-900/30">
+                    <MessageSquare className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
+                  </div>
+                  <h3 className="font-semibold text-lg">Technical Discussion</h3>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Happy to discuss your project requirements
+                </p>
+              </CardContent>
+            </Card>
+          </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* Contact Form */}
