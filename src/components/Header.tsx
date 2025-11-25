@@ -24,7 +24,7 @@ export function Header() {
 
   // Handle dark mode
   useEffect(() => {
-    const isDarkMode = document.documentElement.classList.contains('light')
+    const isDarkMode = document.documentElement.classList.contains('dark')
     setIsDark(isDarkMode)
   }, [])
 
@@ -43,12 +43,11 @@ export function Header() {
     }
   }
 
-  // Initialize theme from localStorage or system preference
+  // Initialize theme from localStorage (defaults to light)
   useEffect(() => {
     const savedTheme = localStorage.getItem('theme')
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
     
-    if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+    if (savedTheme === 'dark') {
       document.documentElement.classList.add('dark')
       setIsDark(true)
     } else {
