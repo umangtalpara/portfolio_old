@@ -24,7 +24,7 @@ export function Header() {
 
   // Handle dark mode
   useEffect(() => {
-    const isDarkMode = document.documentElement.classList.contains('dark')
+    const isDarkMode = document.documentElement.classList.contains('light')
     setIsDark(isDarkMode)
   }, [])
 

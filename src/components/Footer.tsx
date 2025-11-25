@@ -51,6 +51,12 @@ export function Footer() {
                 Projects
               </Link>
               <Link
+                to="/skills"
+                className="text-sm text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors focus:outline-none focus:ring-2 focus:ring-ring rounded px-1"
+              >
+                Skills
+              </Link>
+              <Link
                 to="/contact"
                 className="text-sm text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors focus:outline-none focus:ring-2 focus:ring-ring rounded px-1"
               >
